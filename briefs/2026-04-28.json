@@ -1,0 +1,74 @@
+{
+  "date": "Tuesday, April 28",
+  "calendar": [
+    {"time": "10:00 AM", "title": "Team standup"},
+    {"time": "2:00 PM",  "title": "1:1 with manager"}
+  ],
+  "sections": [
+    {
+      "title": "AI & LLMs",
+      "emoji": "",
+      "items": [
+        {"text": "OpenAI ships GPT-5 with extended reasoning and 1M token context", "url": "https://openai.com/blog", "source": "openai.com"},
+        {"text": "Meta releases Llama 4 Scout with multimodal capabilities and 10M context window", "url": "https://ai.meta.com", "source": "ai.meta.com"},
+        {"text": "Anthropic raises $3.5B at $61.5B valuation to accelerate Claude development", "url": "https://anthropic.com", "source": "anthropic.com"}
+      ]
+    },
+    {
+      "title": "DevOps & Cloud",
+      "emoji": "",
+      "items": [
+        {"text": "Kubernetes 1.32 adds sidecar containers as a stable feature", "url": "https://kubernetes.io/blog", "source": "kubernetes.io"},
+        {"text": "AWS announces Aurora DSQL — distributed SQL with 99.999% availability SLA", "url": "https://aws.amazon.com", "source": "aws.amazon.com"}
+      ]
+    },
+    {
+      "title": "Linux & Open Source",
+      "emoji": "",
+      "items": [
+        {"text": "Linux 6.10 kernel released with improved Rust driver support and RISC-V fixes", "url": "https://lkml.org", "source": "lkml.org"},
+        {"text": "systemd 257 ships with new service credential management and TPM2 improvements", "url": "https://systemd.io", "source": "systemd.io"}
+      ]
+    },
+    {
+      "title": "Meta",
+      "emoji": "",
+      "items": [
+        {"text": "META stock up 2.4% after Q1 earnings beat; ad revenue $36.4B vs $36.1B estimate", "url": "https://investor.fb.com", "source": "investor.fb.com"},
+        {"text": "Meta Connect 2026 announced for September — Quest 4 and smart glasses expected", "url": "https://about.meta.com", "source": "about.meta.com"}
+      ]
+    },
+    {
+      "title": "Columbus / Ohio",
+      "emoji": "",
+      "items": [
+        {"text": "Columbus City Council approves $1.2B short North transit corridor expansion project", "url": "https://columbus.gov", "source": "columbus.gov"},
+        {"text": "New Albany data center campus breaks ground — Intel-adjacent facility creates 200 jobs", "url": "https://dispatch.com", "source": "dispatch.com"}
+      ]
+    },
+    {
+      "title": "Android & Gaming",
+      "emoji": "",
+      "items": [
+        {"text": "Android 16 Beta 4 released with predictive back animations and health platform APIs", "url": "https://developer.android.com", "source": "developer.android.com"},
+        {"text": "Steam hits 40M concurrent users record during summer sale weekend", "url": "https://store.steampowered.com", "source": "steampowered.com"}
+      ]
+    },
+    {
+      "title": "Breaking News",
+      "emoji": "",
+      "items": [
+        {"text": "US Senate passes revised AI liability framework; President expected to sign this week", "url": "https://reuters.com", "source": "reuters.com"},
+        {"text": "Major ransomware group LockBit 4.0 disrupted in coordinated international law enforcement op", "url": "https://cisa.gov", "source": "cisa.gov"}
+      ]
+    },
+    {
+      "title": "Interesting Finds",
+      "emoji": "",
+      "items": [
+        {"text": "HN: 'I built a personal finance tracker using pure SQLite with no backend' — 1200 points", "url": "https://news.ycombinator.com", "source": "news.ycombinator.com"},
+        {"text": "GitHub trending: open-interpreter v2 hits 50k stars — runs code from natural language", "url": "https://github.com/trending", "source": "github.com/trending"}
+      ]
+    }
+  ]
+}
